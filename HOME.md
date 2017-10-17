@@ -1,1 +1,6 @@
-Project of AsterixDB Web Console
+# AsterixDB Web Console
+Project to implement new AsterixDB Web Interface.
+
+# Environment
+* Angular2
+* PrimenNG
