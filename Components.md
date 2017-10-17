@@ -2,7 +2,7 @@
 > sfsdfsdfsf
 > 
 
-![Structure](/new_console/public/images/Components structure.png)
+![](new_console/public/images/components_structure.png)
 
 > * main
 > * app.component
