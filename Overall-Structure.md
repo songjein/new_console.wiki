@@ -22,10 +22,11 @@
 * createds
 * drop
 
-# Services
+# [[Services]]
 * query.service
+* globals
 
-# Pipes
+# [[Pipes]]
 * attachQMark
 * keys
 * objectarraytpye
