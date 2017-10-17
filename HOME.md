@@ -4,7 +4,7 @@ Project to implement new AsterixDB Web Interface.
 # Environment
 * Angular2
 * PrimenNG
-* Express for serving static file (will be changed to Servlet - already developed)
+* Express for serving static file at port 5000 (will be changed to Servlet - already developed)
 
 # Access
 * sclab.gachon.ac.kr:5000
