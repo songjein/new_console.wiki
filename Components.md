@@ -13,6 +13,10 @@
 >   * The template(html) and style(css) for AppComponent are in this code.
 >   * It calls `navbar`, `sidebar`, `tab-menu`, and `router-outlet`.
 
+# proxy
+> `ProxyComponent` is an empty component for page refreshing. Every routed components pass this component.
+> * proxy.component.ts
+
 # navbar
 > `NavbarComponent` shows the selected dataverse and dataset.
 > * navbar.component.ts
@@ -75,7 +79,3 @@
 # codemirror
 > We integrated codemirror (using `ng2-codemirror`) with our application and modified for custom mode (sql++ highlighting). `codemirror.js(^5.23.0)` is included in the `index.html`.
 > * codemirror.component.ts
-
-# proxy
-> `ProxyComponent` is an empty component for page refreshing.
-> * proxy.component.ts
