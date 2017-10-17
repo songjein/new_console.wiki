@@ -7,7 +7,7 @@ Project to implement new AsterixDB Web Interface.
 * Express for serving static file at port 5000 (will be changed to Servlet - already developed)
 
 # Access
-> If you want to check demo, click [link](https://sclab.gachon.ac.kr:5000)
+> If you want to check demo, click [link](http://sclab.gachon.ac.kr:5000)
 
 # Run
 * install node.js(v6)
