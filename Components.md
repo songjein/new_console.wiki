@@ -1,4 +1,3 @@
-# Components
 > A component controls a patch of screen called a view.
 
 ![](https://github.com/songjein/new_console/blob/master/public/images/components.png)
