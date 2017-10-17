@@ -1,9 +1,9 @@
 ![](https://github.com/songjein/new_console/blob/master/public/images/structure.png)
 
-# [[Module|Module]]
+# [[Module|02 Module]]
 * app.module
 
-# [[Components|Components]]
+# [[Components|03 Components]]
 * main
 * app.component
 * navbar
@@ -19,11 +19,11 @@
 * createds
 * drop
 
-# [[Services]]
+# [[Services|04 Services]]
 * query.service
 * globals
 
-# [[Pipes]]
+# [[Pipes|05 Pipes]]
 * attachQMark
 * keys
 * objectarraytpye
