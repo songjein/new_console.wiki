@@ -5,5 +5,5 @@
 > * query.service.ts
 
 # globals
-> `Globals` has global variables shared by all components as a service.
+> `Globals` has global variables shared by all components as a service. And it has some shared method, as the number of these method is increased, now we need to refactor them.
 > * globals.ts
