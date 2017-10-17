@@ -1,7 +1,5 @@
-# Module
-> 설명 ㄴ아런아러마ㅣㄴ얼함넝하젇하ㅓㅁ나ㅣㅇ러마ㅣㄴ얼
->
-> * [[app.module|#app module]]
+> Angular apps are modular and Angular has its own modularity system. Every Angular app has at least one NgModule class.
 
-# app module
-> 설명ㄴ아러ㅏㅣㄴ어라ㅣㅁ농하ㅣㅁ저댜허쟏러ㅏㅈㄷ
+# app.module
+> It is the root module named `AppModule`.
+> * app.module.ts
