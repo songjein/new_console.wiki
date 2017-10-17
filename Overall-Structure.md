@@ -1,4 +1,4 @@
-![](https://github.com/songjein/new_console/blob/master/public/images/components_structure.png)
+![](https://github.com/songjein/new_console/blob/master/public/images/structure.png)
 
 # [[Module|Module]]
 * app.module
