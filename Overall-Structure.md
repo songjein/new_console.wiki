@@ -3,10 +3,10 @@
 > 웹 화면 놓고 어디어디 사용되는지 정리할 것  
 > 각각 링크를 달아서 해당하는 페이지 화면으로 이동하도록 할 것
 
-# Module
+# [[Module|Module]]
 * app.module
 
-# Components
+# [[Components|Components]]
 * main
 * app.component
 * navbar
