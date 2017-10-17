@@ -4,21 +4,6 @@
 
 ![](https://github.com/songjein/new_console/blob/master/public/images/components_structure.png)
 
-> * main
-> * app.component
-> * navbar
-> * sidebar
-> * tab
-> * browse
-> * datatype
-> * query.component
-> * codemirror
-> * proxy
-> * createdv
-> * createdt
-> * createds
-> * drop
-
 # main 
 > dfdf
 
