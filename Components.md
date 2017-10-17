@@ -1,6 +1,9 @@
 # Components
 > sfsdfsdfsf
 > 
+
+![Structure](/new_console/public/images/Components structure.png)
+
 > * main
 > * app.component
 > * navbar
