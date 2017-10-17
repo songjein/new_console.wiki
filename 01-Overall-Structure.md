@@ -1,6 +1,6 @@
 ![](https://github.com/songjein/new_console/blob/master/public/images/structure.png)
 
-# Project Directory
+# Project Root Directory
 * app/ has all the application's components
 * app.js is express framework's setup
 * bin/ is binary files of express 
