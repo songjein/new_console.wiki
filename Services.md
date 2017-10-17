@@ -1,4 +1,4 @@
-> Service is a broad category encompassing any value, function, or feature that our application needs.
+> Service provide some shared variables or services
 
 # query.service
 > `QueryService` sends query parameter to the database and returns the results.
