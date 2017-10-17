@@ -2,8 +2,6 @@
 > sfsdfsdfsf
 > 
 
-![](https://github.com/songjein/new_console/blob/master/public/images/components_structure.png)
-
 # main 
 > dfdf
 
