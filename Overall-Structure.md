@@ -1,5 +1,3 @@
-# Overall Structure
-
 ![](https://github.com/songjein/new_console/blob/master/public/images/components_structure.png)
 
 # [[Module|Module]]
