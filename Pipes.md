@@ -1,19 +1,17 @@
-# Pipes
-> dfdf
-> 
-> * attachQMark
-> * keys
-> * objectarraytype
-> * objecttype
+> We use pipes in our templates to improve the user experience by transforming values for display.
 
 # attachQMark
-> dfdf
+> `AttachQMarkPipe` 
+> * attachQMark.pipe.ts
 
 # keys
-> dfkdjf
+> `KeysPipe` extracts keys in the object.
+> * keys.pipe.ts
 
 # objectarraytype
-> dfdf
+> 
+> * objectarraytype.pipe.ts
 
 # objecttype
-> sksk
+> 
+> * objecttype.pipe.ts
