@@ -1,11 +1,9 @@
-# Services
-> dfkdf
-> 
-> * query.service
-> * globals
+> Service is a broad category encompassing any value, function, or feature that our application needs.
 
 # query.service
-> dfdf
+> `QueryService` sends query parameter to the database and returns the results.
+> * query.service.ts
 
 # globals
-> sdfsf
+> `Globals` has global variables shared by all components as a service.
+> * globals.ts
